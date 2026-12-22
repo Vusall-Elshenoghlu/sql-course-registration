@@ -2,7 +2,8 @@
 
 | | |
 |---|---|
-| **Tələbələr** | Hüseynli Vüsal | Mamedova Güləbatın | Sultanlı Çiçək
+| **Tələbələr** | Hüseynli Vüsal | Mamedova Güləbatın | Sultanlı Çiçək | Gülməmmədova Xədicə
+
 | **Qrup** | M666tr2 |
 | **Fənn** | Verilənlər bazası, Payız 2026 |
 | **DBMS** | MySQL 8.0 (MySQL Workbench 8.0 CE ilə yoxlanılıb) |
